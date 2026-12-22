@@ -1,0 +1,1 @@
+"""Standalone Pygame drawing application."""
